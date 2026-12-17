@@ -1,0 +1,14 @@
+# Cartelle di build
+cmake-build-*/
+build/
+
+# Impostazioni locali di CLion
+.idea/
+
+# File di sistema
+.DS_Store
+Thumbs.db
+
+# Dataset e risultati
+data/
+results/
